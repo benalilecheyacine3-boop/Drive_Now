@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Booking - DriveNow</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <nav>
+
+        <h2>Drive<span>Now</span></h2>
+
+        <a href="index.html">Home</a>
+
+        <a href="cars.html">Our Cars</a>
+
+        <a href="booking.html">Booking</a>
+
+    </nav>
+
+    <section class="booking-section">
+
+        <h1>Book Your Car</h1>
+
+        <p>Complete the form to reserve your vehicle.</p>
+
+        <form id="bookingForm">
+
+            <label>Full Name</label>
+
+            <input type="text" id="customerName"
+
+                   placeholder="Enter your name" required>
+
+            <label>Phone Number</label>
+
+            <input type="tel" id="phone"
+
+                   placeholder="Enter your phone number" required>
+
+            <label>Select Car</label>
+
+            <select id="car" required>
+
+                <option value="BMW Series 3" data-price="8000">
+
+                    BMW Series 3 - 8000 DA/day
+
+                </option>
+
+                <option value="Mercedes Class C" data-price="10000">
+
+                    Mercedes Class C - 10000 DA/day
+
+                </option>
+
+                <option value="Peugeot 208" data-price="5000">
+
+                    Peugeot 208 - 5000 DA/day
+
+                </option>
+
+            </select>
+
+            <label>Start Date</label>
+
+            <input type="date" id="startDate" required>
+
+            <label>End Date</label>
+
+            <input type="date" id="endDate" required>
+
+            <h3 id="totalPrice">Total: 0 DA</h3>
+
+            <button type="submit">Confirm Booking</button>
+
+        </form>
+
+    </section>
+
+    <script src="js/booking.js"></script>
+
+</body>
+
+</html>
